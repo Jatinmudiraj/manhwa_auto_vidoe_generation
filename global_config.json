@@ -1,0 +1,44 @@
+{
+  "production_defaults": {
+    "resolution": [1280, 720],
+    "fps": 25,
+    "quality_tags": "score_9, score_8_up, score_7_up, rating_safe, high-end manhwa style, webtoon digital painting, vibrant digital masterpiece",
+    "negative_prompt": "score_6, score_5, score_4, (low quality, worst quality:1.2), (bad anatomy, bad hands:1.2), text, watermark, signature, username, blurry, logo, extra digit, fewer digits, cropped, (monochrome, grayscale:1.1), (sketch:1.1)",
+    "sampling": {
+      "steps": 28,
+      "guidance_scale": 6.5,
+      "scheduler": "DPMSolverMultistepScheduler"
+    }
+  },
+  "audio_defaults": {
+    "engine": "vibevoice",
+    "model": "tarun7r/vibevoice-hindi-1.5B",
+    "language": "hindi",
+    "voice_gender": "female",
+    "voice_preset": "en-Maya_woman.wav",
+    "fallback_engine": "edge-tts",
+    "voice_hindi_female": "hi-IN-SwaraNeural",
+    "voice_hindi_male": "hi-IN-MadhurNeural",
+    "mood_prosody": {
+      "neutral": {"pitch": "0Hz", "rate": "0%", "volume": "0dB"},
+      "angry": {"pitch": "-2Hz", "rate": "+10%", "volume": "+12dB"},
+      "sad": {"pitch": "-5Hz", "rate": "-15%", "volume": "-5dB"},
+      "whisper": {"pitch": "-3Hz", "rate": "-20%", "volume": "-20dB"},
+      "excited": {"pitch": "+10Hz", "rate": "+20%", "volume": "+5dB"},
+      "scared": {"pitch": "+15Hz", "rate": "+25%", "volume": "-2dB"}
+    }
+  },
+  "video_defaults": {
+    "zoom_max": 1.18,
+    "transition_type": "fade",
+    "crf": 20,
+    "audio_bitrate": "192k"
+  },
+  "paths": {
+    "queue": "queue",
+    "completed": "completed_stories",
+    "failed": "failed_jobs",
+    "temp": "temp",
+    "logs": "logs"
+  }
+}

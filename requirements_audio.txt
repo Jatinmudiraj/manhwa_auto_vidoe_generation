@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────
+# Manhwa Gen — Audio Requirements (V6.0)
+# Primary Engine : tarun7r/vibevoice-hindi-1.5B (VibeVoice)
+# Fallback Engine: edge-tts (hi-IN-SwaraNeural — female)
+# ─────────────────────────────────────────────────────────────────
+
+# VibeVoice dependencies (installed separately via new_audio_model/vibenv)
+# Run: cd new_audio_model && pip install -e . (inside vibenv)
+# torch         — installed by vibenv
+# accelerate    — installed by vibenv
+# transformers  — installed by vibenv
+# diffusers     — installed by vibenv
+
+# ─── Audio pipeline ───
+pydub
+scipy
+soundfile
+numpy>=1.24.0
+
+# ─── Edge-TTS fallback ───
+edge-tts
+
+# ─── YouTube uploader ───
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+
+# ─── Misc ───
+pydantic>=2.0.0
+typing-extensions>=4.8.0

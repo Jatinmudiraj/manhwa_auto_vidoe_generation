@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────
+# Manhwa Gen — .gitignore
+# ─────────────────────────────────────────────
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments (large, not version-controlled)
+audio_env/
+cloning_env/
+venv/
+env/
+new_audio_model/vibenv/
+
+# ─── Generated / Temp Output (can be regenerated) ───
+clips/
+temp_assembly/
+generated_audio/
+voice_previews/
+completed_stories/
+scratch/
+queue/
+
+# ─── Final Videos (large binaries — track separately if needed) ───
+video_generated/
+
+# ─── Story images (generated, large) ───
+story_images/
+
+# ─── Raw audio training data (too large for git) ───
+audio_sample/*.mp4
+audio_sample/*.webm
+audio_sample/*.wav
+audio_sample/*.mp3
+
+# Keep the clean reference wavs (small, important)
+!audio_sample/voice1_ultra_clean.wav
+!audio_sample/voice3_ultra_clean.wav
+
+# ─── Logs ───
+logs/
+*.log
+
+# ─── Secrets & credentials ───
+.env
+credentials.token
+client_secrets.json
+
+# ─── OS / Editor ───
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
